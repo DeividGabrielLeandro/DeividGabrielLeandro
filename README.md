@@ -1,83 +1,45 @@
 <p align="center">
-  <img src="banner (1).svg" alt="Deivid Gabriel Leandro · Desenvolvedor em formação · C# · .NET · Hyerofania" width="100%">
+  <img src="banner.svg" alt="Deivid Gabriel Leandro · Desenvolvedor em formação · C# · .NET" width="100%">
+</p>
+
+<h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Sobre mim <img src="ramo-dir.svg" alt="" height="22"></h2>
+
+<p align="center">
+  <i>Construo aplicações reais para aprender de verdade: banco de dados, interface, APIs e organização de projeto.</i>
 </p>
 
 <p align="center">
-  <i>Construo aplicações reais para aprender de verdade: banco de dados, interface, APIs e organização de projeto.</i><br>
-  Criador da <b>Hyerofania</b>, onde cada projeto leva o nome de um deus do Olimpo.
+  Estudante de <b>Programação de Jogos Digitais</b> no <b>SENAI</b>.<br>
+  Agora estou desenvolvendo o <b>Hermes</b>, um site full-stack com API em <b>ASP.NET Core</b>, <b>PostgreSQL</b> e <b>JavaScript</b> que conversa com várias IAs.<br>
+  Já desenvolvi um app mobile completo com <b>.NET MAUI</b> e <b>SQLite</b>.<br>
+  Tenho interesse em <b>desenvolvimento de software</b>, <b>cibersegurança</b> e projetos que unem <b>software e hardware</b>.<br>
+  <b>Busco uma oportunidade de estágio remoto em desenvolvimento.</b>
+</p>
+
+<p align="center">
+  <a href="https://hermes-b1r.pages.dev"><img src="https://img.shields.io/badge/Hermes-no_ar-730C1E?style=for-the-badge" alt="Hermes no ar"></a>
+  <a href="https://www.linkedin.com/in/deividgabrielleandro"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:deividgabrielleandro26@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <img src="https://img.shields.io/badge/aberto_a_est%C3%A1gio_remoto-5E0B20?style=for-the-badge" alt="Aberto a estágio remoto">
 </p>
 
 <p align="center">
   <img src="folhas-caindo.svg" alt="" width="100%">
 </p>
 
-<h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Sobre mim <img src="ramo-dir.svg" alt="" height="22"></h2>
-
 <p align="center">
-  Estudante de <b>Programação de Jogos Digitais</b> no <b>SENAI</b>.<br>
-  Aprendo construindo: transformo o que estudo em aplicações reais, com banco de dados, versionamento e organização de projeto.<br>
-  Agora estou desenvolvendo o <b>Hermes</b>, um site full-stack com API em <b>ASP.NET Core</b>, <b>PostgreSQL</b> e <b>JavaScript</b> que conversa com várias IAs.<br>
-  Já desenvolvi um app mobile completo com <b>.NET MAUI</b> e <b>SQLite</b>.<br>
-  Tenho interesse em <b>desenvolvimento de software</b>, <b>cibersegurança</b> e projetos que unem <b>software e hardware</b>.
+  <img src="hyerofania.svg" alt="Hyerofania · Mitologia em forma de código" width="100%">
 </p>
-
-<p align="center">
-  <img src="folhas-caindo-coroa.svg" alt="" width="100%">
-</p>
-
-<h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Hyerofania <img src="ramo-dir.svg" alt="" height="22"></h2>
 
 <p align="center">
   <i>Hierofania: a manifestação do sagrado. Do grego</i> hierós <i>(sagrado) +</i> phaínein <i>(mostrar).</i>
 </p>
 
 <p align="center">
-  <b>Mitologia em forma de código.</b><br>
-  A Hyerofania é a marca dos meus projetos. Cada um recebe o nome de um deus da mitologia grega, de acordo com o que ele faz.
+  A <b>Hyerofania</b> é a marca dos meus projetos. Cada um recebe o nome de um deus da mitologia grega, de acordo com o que ele faz.
 </p>
 
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="icone_B_estatua.png" alt="Ícone do ATHENA" width="80"><br>
-      <b>ATHENA</b><br>
-      <sub><i>deusa da sabedoria</i></sub><br><br>
-      App que organiza os estudos<br><br>
-      <sub>✓ concluído</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="icone-hermes.png" alt="Ícone do Hermes" width="80"><br>
-      <b>HERMES</b><br>
-      <sub><i>mensageiro dos deuses</i></sub><br><br>
-      Site que leva as suas mensagens até as IAs<br><br>
-      <sub>v2.5 no ar</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="coroa.svg" alt="Coroa de louros" width="80"><br>
-      <b>OLIMPO</b><br>
-      <sub><i>morada dos deuses</i></sub><br><br>
-      Login único para todos os sites da Hyerofania<br><br>
-      <sub>em breve</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="coroa.svg" alt="Coroa de louros" width="80"><br>
-      <b>HEFESTO</b><br>
-      <sub><i>ferreiro dos deuses</i></sub><br><br>
-      Uma forja onde várias IAs trabalham em equipe<br><br>
-      <sub>em breve</sub>
-    </td>
-  </tr>
-</table>
-</div>
-
-<p align="center">
-  <img src="folhas-caindo.svg" alt="" width="100%">
-</p>
-
-<h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Projetos em destaque <img src="ramo-dir.svg" alt="" height="22"></h2>
-
-### HERMES · Site de chat com IA *(em desenvolvimento)*
+### HERMES · o mensageiro dos deuses *(em desenvolvimento)*
 
 <img align="left" src="icone-hermes.png" alt="Ícone do Hermes" width="96">
 
@@ -110,7 +72,7 @@ Site full-stack para conversar com várias IAs num só lugar, cada pessoa com as
 
 → [**Ver o projeto**](https://github.com/DeividGabrielLeandro/Hermes) · [**Abrir o site**](https://hermes-b1r.pages.dev)
 
-### ATHENA · Aplicativo
+### ATHENA · a deusa da sabedoria
 
 <img align="left" src="icone_B_estatua.png" alt="Ícone do ATHENA" width="96">
 
@@ -126,6 +88,19 @@ Aplicativo Android para organizar os estudos: cronômetro, metas, sessões com a
 
 → [**Ver o projeto**](https://github.com/DeividGabrielLeandro/ATHENA-Aplicativo)
 
+<p align="center">
+  <img src="coroa.svg" alt="" width="48"><br>
+  <sub>EM BREVE NA FORJA</sub><br>
+  <b>OLIMPO</b> · login único para todos os sites da Hyerofania<br>
+  <b>HEFESTO</b> · uma forja onde várias IAs trabalham em equipe
+</p>
+
+<p align="center">
+  <img src="folhas-caindo-coroa.svg" alt="" width="100%">
+</p>
+
+<h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Outros projetos <img src="ramo-dir.svg" alt="" height="22"></h2>
+
 ### Comunicação óptica com laser
 
 Transforma uma mensagem em binário, envia pelo feixe de um laser controlado por um Arduino e reconstrói o texto no computador com um ESP32 e um sensor de luz.
@@ -138,7 +113,7 @@ Transforma uma mensagem em binário, envia pelo feixe de um laser controlado por
 → [**Ver o projeto**](https://github.com/DeividGabrielLeandro/Comunicacao-Via-Laser) · [**Ver a demonstração**](https://youtu.be/H8zstGOGnCA)
 
 <p align="center">
-  <img src="folhas-caindo-coroa.svg" alt="" width="100%">
+  <img src="folhas-caindo.svg" alt="" width="100%">
 </p>
 
 <h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Experiências <img src="ramo-dir.svg" alt="" height="22"></h2>
@@ -160,7 +135,7 @@ Transforma uma mensagem em binário, envia pelo feixe de um laser controlado por
 </p>
 
 <p align="center">
-  <img src="folhas-caindo.svg" alt="" width="100%">
+  <img src="folhas-caindo-coroa.svg" alt="" width="100%">
 </p>
 
 <h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Tecnologias <img src="ramo-dir.svg" alt="" height="22"></h2>
@@ -211,7 +186,7 @@ Transforma uma mensagem em binário, envia pelo feixe de um laser controlado por
 </p>
 
 <p align="center">
-  <img src="folhas-caindo-coroa.svg" alt="" width="100%">
+  <img src="folhas-caindo.svg" alt="" width="100%">
 </p>
 
 <h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Estatísticas <img src="ramo-dir.svg" alt="" height="22"></h2>
@@ -230,17 +205,15 @@ Transforma uma mensagem em binário, envia pelo feixe de um laser controlado por
 </p>
 
 <p align="center">
-  <img src="folhas-caindo.svg" alt="" width="100%">
-</p>
-
-<h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Objetivo <img src="ramo-dir.svg" alt="" height="22"></h2>
-
-<p align="center">
-  Estou construindo meu portfólio para entrar na área de tecnologia.<br>
-  <b>Busco uma oportunidade de estágio remoto em desenvolvimento</b>, onde eu possa continuar evoluindo e transformar estudo em experiência profissional.
+  <img src="folhas-caindo-coroa.svg" alt="" width="100%">
 </p>
 
 <h2 align="center"><img src="ramo-esq.svg" alt="" height="22"> Contato <img src="ramo-dir.svg" alt="" height="22"></h2>
+
+<p align="center">
+  Estou construindo meu portfólio para entrar na área de tecnologia e busco uma oportunidade de <b>estágio remoto em desenvolvimento</b>,<br>
+  onde eu possa continuar evoluindo e transformar estudo em experiência profissional.
+</p>
 
 <p align="center">
   <a href="mailto:deividgabrielleandro26@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
@@ -249,9 +222,5 @@ Transforma uma mensagem em binário, envia pelo feixe de um laser controlado por
 </p>
 
 <p align="center">
-  <img src="folhas-caindo-coroa.svg" alt="" width="100%">
-</p>
-
-<p align="center">
-  <img src="rodape.svg" alt="Hyerofania · Mitologia em forma de código" width="100%">
+  <img src="folhas-caindo.svg" alt="" width="100%">
 </p>
