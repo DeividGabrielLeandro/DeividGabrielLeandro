@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagens/topo.png" alt="Deivid Gabriel Leandro · C# · .NET · Back-end · Criador da Hyerofania" width="100%">
+  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/topo-claro.png"><img src="imagens/topo-escuro.png" alt="Deivid Gabriel Leandro · C# · .NET · Back-end · Criador da Hyerofania" width="100%"></picture>
 </p>
 
 <p align="center">
