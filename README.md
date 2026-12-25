@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="imagens/topo-claro.png"><img src="imagens/topo-escuro.png" alt="Deivid Gabriel Leandro · C# · .NET · Back-end" width="100%"></picture>
+  <img src="imagens/topo.png" alt="Deivid Gabriel Leandro · C# · .NET · Back-end · Criador da Hyerofania" width="100%">
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 <br>
 
 <p align="center">
-  <a href="https://hyerofania.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="imagens/hyerofania-letreiro-claro.svg"><img src="imagens/hyerofania-letreiro-escuro.svg" alt="Hyerofania" width="380"></picture></a>
+  <a href="https://hyerofania.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="imagens/hyerofania-letreiro-claro.svg"><img src="imagens/hyerofania-letreiro-escuro.svg" alt="Hyerofania" width="300"></picture></a>
 </p>
 
 <p align="center">
