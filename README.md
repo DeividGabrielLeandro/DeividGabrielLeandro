@@ -34,9 +34,9 @@
 
 O mensageiro dos deuses leva as suas mensagens até as IAs. É um site para conversar com várias delas num só lugar, cada pessoa com as próprias chaves de API.
 
-Ele lembra do que já foi conversado, pesquisa na internet, entende áudio e imagem e guarda as conversas criptografadas.
+No **modo Caduceu**, você só escreve, e o Hermes decide qual IA responde. Ele também lembra do que já foi conversado, pesquisa na internet e guarda as conversas criptografadas.
 
-A **v2.13** está no ar.
+Projeto finalizado: a **versão 3.0** está no ar.
 
 `ASP.NET Core` `C#` `JavaScript` `PostgreSQL`
 
